@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Base ───────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: #F8F5F0;
+  color: #111111;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+/* ─── Typography ─────────────────────────────────────────────── */
+.headline {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+}
+
+.headline-upright {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: -0.015em;
+}
+
+.label-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+/* ─── Scrollbar hide ─────────────────────────────────────────── */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ─── Cursor & selection ─────────────────────────────────────── */
+::selection { background: rgba(184, 138, 68, 0.18); color: #111; }
+
+/* ─── Buttons ────────────────────────────────────────────────── */
+.btn-wine {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 13px 30px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fff; background: #8B1E1E;
+  border: 1.5px solid #8B1E1E;
+  text-decoration: none; cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+.btn-wine:hover { background: #5C1010; border-color: #5C1010; transform: translateY(-1px); }
+
+.btn-outline-dark {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 13px 30px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #111; background: transparent;
+  border: 1.5px solid rgba(17,17,17,0.3);
+  text-decoration: none; cursor: pointer;
+  transition: border-color 0.3s, transform 0.2s;
+}
+.btn-outline-dark:hover { border-color: #111; transform: translateY(-1px); }
+
+.btn-outline-white {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 13px 30px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fff; background: transparent;
+  border: 1.5px solid rgba(255,255,255,0.45);
+  text-decoration: none; cursor: pointer;
+  transition: border-color 0.3s, transform 0.2s;
+}
+.btn-outline-white:hover { border-color: rgba(255,255,255,0.85); transform: translateY(-1px); }
+
+/* ─── Thin rule ──────────────────────────────────────────────── */
+.rule { width: 32px; height: 1px; background: #B88A44; display: inline-block; }
+
+/* ─── Image fit helper ───────────────────────────────────────── */
+.img-cover { width: 100%; height: 100%; object-fit: cover; }
